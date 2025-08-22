@@ -1,0 +1,162 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: sans-serif;
+  background: #f9f9f9;
+  color: #222;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.container {
+  background: #fff;
+  width: 90%;
+  max-width: 480px;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;  /* start content at top */
+  align-items: center;
+  overflow-y: auto;
+  max-height: 90vh;
+}
+
+.hidden {
+  display: none;
+}
+
+h1,
+h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+button {
+  padding: 12px 24px;
+  border: none;
+  border-radius: 6px;
+  background: #0066cc;
+  color: #fff;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+button:disabled {
+  background: #aaa;
+  cursor: default;
+}
+
+.header {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+#timer {
+  font-size: 1.2rem;
+}
+
+#progress-container {
+  flex: 1;
+  height: 10px;
+  background: #e0e0e0;
+  border-radius: 5px;
+  margin-left: 10px;
+  overflow: hidden;
+}
+
+#progress-bar {
+  height: 100%;
+  width: 0;
+}
+
+#question-box {
+  width: 100%;
+  margin: 20px 0;
+}
+
+.option {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  margin: 8px 0;
+  cursor: pointer;
+}
+
+.option.selected {
+  background: #d0eaff;
+  border-color: #0066cc;
+}
+
+.nav-buttons {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+}
+
+#score {
+  font-size: 1.2rem;
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+#details {
+  width: 100%;
+  margin-top: 20px;
+}
+
+.detail-item {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  margin-bottom: 12px;
+}
+
+.detail-item.correct {
+  border-left: 5px solid #28a745;
+}
+
+.detail-item.incorrect {
+  border-left: 5px solid #dc3545;
+}
+
+.detail-item .marker {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  margin-right: 10px;
+}
+
+.detail-item.correct .marker {
+  background: #28a745;
+}
+
+.detail-item.incorrect .marker {
+  background: #dc3545;
+}
+
+@media (max-width: 400px) {
+  .container {
+    padding: 15px;
+  }
+  button {
+    font-size: 0.9rem;
+    padding: 10px 20px;
+  }
+  #timer {
+    font-size: 1rem;
+  }
+}
